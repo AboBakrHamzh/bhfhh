@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "switchLang": "AR"
+  },
+  "hero": {
+    "tagline": "Graphic Design · Motion · Web Dev",
+    "intro": "I turn ideas into unforgettable visual experiences",
+    "cta_work": "View Work",
+    "cta_contact": "Start a Project",
+    "scroll": "Scroll"
+  },
+  "marquee": {
+    "text": "Graphic Design · Motion Design · Web Development · Brand Identity · Video Editing · App Design ·"
+  },
+  "work": {
+    "title": "Selected Work",
+    "subtitle": "Projects where beauty meets function",
+    "view": "View Project",
+    "viewAll": "All Work"
+  },
+  "services": {
+    "title": "What I Do",
+    "graphic": {
+      "title": "Graphic Design",
+      "desc": "Brand identity, logos, marketing materials, and print/digital design at a professional level."
+    },
+    "motion": {
+      "title": "Motion & Editing",
+      "desc": "Motion graphics, commercials, professional editing, intros, and visual effects."
+    },
+    "web": {
+      "title": "Web & Apps",
+      "desc": "Design and development of websites and mobile apps with exceptional UX and high performance."
+    },
+    "cta": "Request a Quote"
+  },
+  "about": {
+    "short": "I combine three skills rarely found together: design, visual storytelling, and code.",
+    "readMore": "Read the Full Story"
+  },
+  "cta": {
+    "heading": "Let's Build Something Great",
+    "sub": "Your next project deserves better than average.",
+    "button": "Start a Project"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  },
+  "case": {
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "result": "Result",
+    "role": "My Role",
+    "year": "Year",
+    "client": "Client",
+    "next": "Next Project"
+  }
+}
